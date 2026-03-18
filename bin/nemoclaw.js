@@ -375,3 +375,4 @@ const [cmd, ...args] = process.argv.slice(2);
   console.error(`  Run 'nemoclaw help' for usage.`);
   process.exit(1);
 })();
+
